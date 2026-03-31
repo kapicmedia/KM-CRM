@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy: #0d1b2e;
+  --navy2: #122038;
+  --blue: #1B6FD4;
+  --border: rgba(255,255,255,0.1);
+  --card-bg: rgba(255,255,255,0.05);
+  --muted: rgba(255,255,255,0.5);
+}
+
+body { background: var(--navy); font-family: 'DM Sans', sans-serif; }
+.font-bebas { font-family: 'Bebas Neue', sans-serif; }
+input::placeholder { color: rgba(255,255,255,0.3); }
+input:focus { outline: none; border-color: var(--blue) !important; }
